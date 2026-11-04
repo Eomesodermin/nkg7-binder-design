@@ -13,6 +13,8 @@ abstract: >-
   mouse NKG7, with a sequence-complexity audit of the designed binders.
 repository-code: "https://github.com/Eomesodermin/nkg7-binder-design"
 license: MIT
+doi: 10.5281/zenodo.23950714
+version: 1.0.0
 keywords:
   - de novo protein design
   - mini-binder
@@ -20,3 +22,4 @@ keywords:
   - ProteinMPNN
   - Boltz-2
   - NKG7
+date-released: "2026-11-04"
