@@ -90,6 +90,19 @@ def find_conf_and_pdb(boltz_dir, name):
     return (conf[0] if conf else None), (pdb[0] if pdb else None)
 
 
+def _safe_json(path):
+    """Load JSON, returning None on empty/corrupt files (outage casualties)."""
+    try:
+        import json as _j
+        with open(path) as _f:
+            txt=_f.read()
+        if not txt.strip():
+            return None
+        return _j.loads(txt)
+    except Exception:
+        return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--boltz-dir", required=True)
@@ -132,14 +145,19 @@ def main():
 
         # gather ALL diffusion samples for this design (model_0..model_{N-1}).
         # In "single" mode we only use model_0; otherwise we aggregate every model.
-        sample_confs = {0: json.load(open(cf))}
+        _c0 = _safe_json(cf)
+        if _c0 is None:
+            continue  # corrupt/empty model_0 (outage) -> drop this design
+        sample_confs = {0: _c0}
         if args.aggregate != "single":
             for mf in glob.glob(os.path.join(pdir, f"confidence_{name}_model_*.json")):
                 mm = re.search(r"_model_(\d+)\.json", os.path.basename(mf))
                 if mm:
                     idx = int(mm.group(1))
                     if idx not in sample_confs:
-                        sample_confs[idx] = json.load(open(mf))
+                        _cm = _safe_json(mf)
+                        if _cm is not None:
+                            sample_confs[idx] = _cm
         n_models = len(sample_confs)
 
         def metric_series(getter):

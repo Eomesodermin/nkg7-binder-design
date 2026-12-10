@@ -1,0 +1,2 @@
+# loop-RMSD matrices from the loop-basin analysis (4 x 135 KB; approved by the repo owner 2026-12-10)
+results/loop_modeling/basins/*/loop_rmsd_matrix.npy

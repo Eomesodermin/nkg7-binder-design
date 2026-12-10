@@ -23,11 +23,16 @@ loops, in both human and mouse?**
 
 ## Main findings
 
-> The pipeline runs end to end at scale (6,000 validated complexes across six arms), but the
+> **Production campaign (v1.0.0).** The pipeline runs end to end at scale (6,000 validated complexes across six arms), but the
 > in-silico evidence for a credible binder is weak. Three designs pass every Boltz-2 filter and one
 > also passes the Chai-1 consensus, and an audit of the designed sequences shows that the confident
 > designs are dominated by low-complexity, alanine-rich helices. **No design is both
 > confident and sequence-diverse, so none is a candidate to take to the bench as it stands.**
+
+> **Full-scale campaign (added after v1.0.0).** Designing against nine MD-derived loop conformers and screening
+> 447,242 designs gave 19 designs confident in both Boltz-2 and Chai-1, 11 of them on the extracellular loops, and
+> **two on-target mouse ECL1 designs that also pass the sequence-complexity audit**, although both sit just below the
+> pLDDT 0.7 fold-confidence threshold (0.66-0.69). Nothing usable came out of the human arms, and no design is cross-reactive. See [`docs/fullscale_campaign_report.md`](docs/fullscale_campaign_report.md).
 
 | Funnel step (6 arms × 500 backbones × top-2 sequences) | Designs |
 |-----|-------:|
@@ -111,7 +116,8 @@ Design choices that shape the results (full rationale in
 | OpenMM 8.2, AlphaFlow | Loop-conformer ensembles |
 
 All results here are computational. Raw run trees, MSAs and trajectories are not stored in the
-repository; `results/` holds the ranked tables and summaries behind every number above.
+repository; `results/` holds the ranked tables and summaries behind every number above. The full
+screened library is described in [`DATA.md`](DATA.md).
 
 ## Assumptions and limitations
 
@@ -153,10 +159,10 @@ cluster-specific settings (account, partitions, conda activation) to adapt.
 configs/    campaign definition (target, arms, parameters)
 pipeline/   stage runners, job renderers, filtering, harvesting, GA refinement, complexity audit
 envs/       conda environment specs
-targets/    NKG7 human and mouse AlphaFold models, hotspots, loop exposure
-results/    smoke-test, production, pre-flight and refinement tables; complexity audit
+targets/    NKG7 human and mouse AlphaFold models, hotspots, loop exposure, loop conformers and ensembles
+results/    smoke-test, production, pre-flight, refinement and full-scale tables; loop-basin analysis; complexity audit
 figures/    summary figures
-docs/       design decisions, target biology and smoke test, GA refinement, running a campaign
+docs/       design decisions, target biology and smoke test, GA refinement, full-scale campaign report, running a campaign
 tests/      unit tests
 ```
 

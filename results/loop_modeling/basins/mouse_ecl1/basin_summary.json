@@ -1,0 +1,170 @@
+{
+  "n_conformers": 130,
+  "n_basins": 9,
+  "basin_cutoff": 2.0,
+  "loop_residues": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "core_residues": 134,
+  "basins": {
+    "1": {
+      "size": 6,
+      "sources": {
+        "implicit": 6
+      },
+      "medoid": "conformer_14.pdb"
+    },
+    "2": {
+      "size": 8,
+      "sources": {
+        "implicit": 8
+      },
+      "medoid": "conformer_13.pdb"
+    },
+    "3": {
+      "size": 11,
+      "sources": {
+        "implicit": 11
+      },
+      "medoid": "conformer_10.pdb"
+    },
+    "4": {
+      "size": 20,
+      "sources": {
+        "implicit": 20
+      },
+      "medoid": "conformer_10.pdb"
+    },
+    "5": {
+      "size": 25,
+      "sources": {
+        "implicit": 1,
+        "explicit": 24
+      },
+      "medoid": "conformer_21.pdb"
+    },
+    "6": {
+      "size": 1,
+      "sources": {
+        "explicit": 1
+      },
+      "medoid": "conformer_22.pdb"
+    },
+    "7": {
+      "size": 25,
+      "sources": {
+        "dl": 25
+      },
+      "medoid": "conformer_23.pdb"
+    },
+    "8": {
+      "size": 33,
+      "sources": {
+        "implicit": 33
+      },
+      "medoid": "conformer_09.pdb"
+    },
+    "9": {
+      "size": 1,
+      "sources": {
+        "implicit": 1
+      },
+      "medoid": "conformer_00.pdb"
+    }
+  },
+  "selected": [
+    {
+      "rank": 0,
+      "conformer": "conformer_09.pdb",
+      "source": "implicit",
+      "basin": 8,
+      "path": "runs/md_replicas/mouse_rep3/conformer_09.pdb"
+    },
+    {
+      "rank": 1,
+      "conformer": "conformer_14.pdb",
+      "source": "implicit",
+      "basin": 1,
+      "path": "runs/md_replicas/mouse_rep2/conformer_14.pdb"
+    },
+    {
+      "rank": 2,
+      "conformer": "conformer_13.pdb",
+      "source": "implicit",
+      "basin": 2,
+      "path": "runs/md_replicas/mouse_rep1/conformer_13.pdb"
+    },
+    {
+      "rank": 3,
+      "conformer": "conformer_10.pdb",
+      "source": "implicit",
+      "basin": 3,
+      "path": "runs/md_replicas/mouse_rep2/conformer_10.pdb"
+    },
+    {
+      "rank": 4,
+      "conformer": "conformer_10.pdb",
+      "source": "implicit",
+      "basin": 4,
+      "path": "runs/md_replicas/mouse_rep4/conformer_10.pdb"
+    },
+    {
+      "rank": 5,
+      "conformer": "conformer_21.pdb",
+      "source": "explicit",
+      "basin": 5,
+      "path": "runs/md_explicit/mouse/conformer_21.pdb"
+    },
+    {
+      "rank": 6,
+      "conformer": "conformer_22.pdb",
+      "source": "explicit",
+      "basin": 6,
+      "path": "runs/md_explicit/mouse/conformer_22.pdb"
+    },
+    {
+      "rank": 7,
+      "conformer": "conformer_23.pdb",
+      "source": "dl",
+      "basin": 7,
+      "path": "runs/alphaflow/dl_mouse/conformer_23.pdb"
+    },
+    {
+      "rank": 8,
+      "conformer": "conformer_00.pdb",
+      "source": "implicit",
+      "basin": 9,
+      "path": "runs/md_replicas/mouse_rep3/conformer_00.pdb"
+    }
+  ]
+}
