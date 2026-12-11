@@ -15,6 +15,10 @@ repository-code: "https://github.com/Eomesodermin/nkg7-binder-design"
 license: MIT
 doi: 10.5281/zenodo.23950714
 version: 1.0.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25050952
+    description: "Full-scale campaign data: design library, backbones, structures, loop ensembles, compute record"
 keywords:
   - de novo protein design
   - mini-binder

@@ -1,7 +1,7 @@
 # De novo mini-binder design against NKG7 extracellular loops
 
 [![CI](https://github.com/Eomesodermin/nkg7-binder-design/actions/workflows/ci.yml/badge.svg)](https://github.com/Eomesodermin/nkg7-binder-design/actions/workflows/ci.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23950714.svg)](https://doi.org/10.5281/zenodo.23950714)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23950714.svg)](https://doi.org/10.5281/zenodo.23950714) Data: [![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25050952.svg)](https://doi.org/10.5281/zenodo.25050952)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A config-driven, reusable pipeline for designing de novo mini-binders against a defined epitope
