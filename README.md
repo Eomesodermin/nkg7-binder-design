@@ -29,7 +29,7 @@ loops, in both human and mouse?**
 > designs are dominated by low-complexity, alanine-rich helices. **No design is both
 > confident and sequence-diverse, so none is a candidate to take to the bench as it stands.**
 
-> **Full-scale campaign (added after v1.0.0).** Designing against nine MD-derived loop conformers and screening
+> **Full-scale campaign (v1.1.0).** Designing against nine MD-derived loop conformers and screening
 > 447,242 designs gave 19 designs confident in both Boltz-2 and Chai-1, 11 of them on the extracellular loops, and
 > **two on-target mouse ECL1 designs that also pass the sequence-complexity audit**, although both sit just below the
 > pLDDT 0.7 fold-confidence threshold (0.66-0.69). Nothing usable came out of the human arms, and no design is cross-reactive. See [`docs/fullscale_campaign_report.md`](docs/fullscale_campaign_report.md).
