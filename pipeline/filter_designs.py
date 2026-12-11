@@ -38,7 +38,7 @@ Usage:
       --iptm-min 0.5 --plddt-min 0.7 --binder-ptm-min 0.5 --rmsd-max 2.0 \
       --out 04_filtered/ranked.csv
 """
-import argparse, json, os, glob, re
+import argparse, os, glob, re
 import numpy as np
 
 
