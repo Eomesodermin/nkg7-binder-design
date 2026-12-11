@@ -1,0 +1,4 @@
+# loop-RMSD matrices from the loop-basin analysis (4 x 135 KB; approved by the repo owner 2026-12-10)
+results/loop_modeling/basins/*/loop_rmsd_matrix.npy
+# per-arm re-fold tables with binder sequences: protein sequences containing AKIA + 16 capitals match the AWS-key pattern (false positive; approved 2026-12-10)
+results/fullscale/*_ds5_ranked_with_seq.csv

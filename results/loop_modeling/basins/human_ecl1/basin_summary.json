@@ -1,0 +1,145 @@
+{
+  "n_conformers": 130,
+  "n_basins": 7,
+  "basin_cutoff": 2.0,
+  "loop_residues": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "core_residues": 134,
+  "basins": {
+    "1": {
+      "size": 34,
+      "sources": {
+        "implicit": 34
+      },
+      "medoid": "conformer_18.pdb"
+    },
+    "2": {
+      "size": 1,
+      "sources": {
+        "implicit": 1
+      },
+      "medoid": "conformer_10.pdb"
+    },
+    "3": {
+      "size": 2,
+      "sources": {
+        "implicit": 2
+      },
+      "medoid": "conformer_01.pdb"
+    },
+    "4": {
+      "size": 11,
+      "sources": {
+        "implicit": 9,
+        "explicit": 2
+      },
+      "medoid": "conformer_11.pdb"
+    },
+    "5": {
+      "size": 5,
+      "sources": {
+        "explicit": 5
+      },
+      "medoid": "conformer_02.pdb"
+    },
+    "6": {
+      "size": 20,
+      "sources": {
+        "implicit": 1,
+        "dl": 19
+      },
+      "medoid": "conformer_16.pdb"
+    },
+    "7": {
+      "size": 57,
+      "sources": {
+        "implicit": 33,
+        "explicit": 18,
+        "dl": 6
+      },
+      "medoid": "conformer_07.pdb"
+    }
+  },
+  "selected": [
+    {
+      "rank": 0,
+      "conformer": "conformer_07.pdb",
+      "source": "implicit",
+      "basin": 7,
+      "path": "runs/md_replicas/human_rep3/conformer_07.pdb"
+    },
+    {
+      "rank": 1,
+      "conformer": "conformer_18.pdb",
+      "source": "implicit",
+      "basin": 1,
+      "path": "runs/md_replicas/human_rep3/conformer_18.pdb"
+    },
+    {
+      "rank": 2,
+      "conformer": "conformer_10.pdb",
+      "source": "implicit",
+      "basin": 2,
+      "path": "runs/md_replicas/human_rep4/conformer_10.pdb"
+    },
+    {
+      "rank": 3,
+      "conformer": "conformer_01.pdb",
+      "source": "implicit",
+      "basin": 3,
+      "path": "runs/md_replicas/human_rep2/conformer_01.pdb"
+    },
+    {
+      "rank": 4,
+      "conformer": "conformer_11.pdb",
+      "source": "explicit",
+      "basin": 4,
+      "path": "runs/md_explicit/human/conformer_11.pdb"
+    },
+    {
+      "rank": 5,
+      "conformer": "conformer_02.pdb",
+      "source": "explicit",
+      "basin": 5,
+      "path": "runs/md_explicit/human/conformer_02.pdb"
+    },
+    {
+      "rank": 6,
+      "conformer": "conformer_16.pdb",
+      "source": "dl",
+      "basin": 6,
+      "path": "runs/alphaflow/dl_human/conformer_16.pdb"
+    }
+  ]
+}

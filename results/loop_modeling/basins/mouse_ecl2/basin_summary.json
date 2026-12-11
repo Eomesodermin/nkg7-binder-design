@@ -1,0 +1,90 @@
+{
+  "n_conformers": 130,
+  "n_basins": 4,
+  "basin_cutoff": 2.0,
+  "loop_residues": [
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+  ],
+  "core_residues": 145,
+  "basins": {
+    "1": {
+      "size": 24,
+      "sources": {
+        "implicit": 24
+      },
+      "medoid": "conformer_15.pdb"
+    },
+    "2": {
+      "size": 9,
+      "sources": {
+        "implicit": 7,
+        "explicit": 2
+      },
+      "medoid": "conformer_05.pdb"
+    },
+    "3": {
+      "size": 25,
+      "sources": {
+        "dl": 25
+      },
+      "medoid": "conformer_20.pdb"
+    },
+    "4": {
+      "size": 72,
+      "sources": {
+        "implicit": 49,
+        "explicit": 23
+      },
+      "medoid": "conformer_19.pdb"
+    }
+  },
+  "selected": [
+    {
+      "rank": 0,
+      "conformer": "conformer_19.pdb",
+      "source": "implicit",
+      "basin": 4,
+      "path": "runs/md_replicas/mouse_rep1/conformer_19.pdb"
+    },
+    {
+      "rank": 1,
+      "conformer": "conformer_15.pdb",
+      "source": "implicit",
+      "basin": 1,
+      "path": "runs/md_replicas/mouse_rep2/conformer_15.pdb"
+    },
+    {
+      "rank": 2,
+      "conformer": "conformer_05.pdb",
+      "source": "implicit",
+      "basin": 2,
+      "path": "runs/md_replicas/mouse_rep4/conformer_05.pdb"
+    },
+    {
+      "rank": 3,
+      "conformer": "conformer_20.pdb",
+      "source": "dl",
+      "basin": 3,
+      "path": "runs/alphaflow/dl_mouse/conformer_20.pdb"
+    }
+  ]
+}
