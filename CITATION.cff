@@ -14,7 +14,7 @@ abstract: >-
 repository-code: "https://github.com/Eomesodermin/nkg7-binder-design"
 license: MIT
 doi: 10.5281/zenodo.23950714
-version: 1.0.0
+version: 1.1.0
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25050952
@@ -26,4 +26,4 @@ keywords:
   - ProteinMPNN
   - Boltz-2
   - NKG7
-date-released: "2026-11-04"
+date-released: "2026-12-11"
